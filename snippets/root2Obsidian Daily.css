@@ -1,0 +1,36 @@
+/*
+ * root2Obsidian Daily – Wochentagsfarben für Daily Notes
+ * Thorsten Mrotzek – MIT (siehe LICENSE)
+ *
+ * Das Daily-Template setzt per cssclasses die Klasse des Wochentags
+ * (monday … sunday). Farben hier anpassen.
+ */
+
+.monday    { --daily-color: #437cf3; }  /* blau      */
+.tuesday   { --daily-color: #51e1e9; }  /* cyan      */
+.wednesday { --daily-color: #52eea3; }  /* mint      */
+.thursday  { --daily-color: #ffd85e; }  /* gelb      */
+.friday    { --daily-color: #fa9f50; }  /* bernstein */
+.saturday  { --daily-color: #c952ed; }  /* lila      */
+.sunday    { --daily-color: #e3365e; }  /* rot       */
+
+/* Titel und H1 in der Tagesfarbe */
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday) .inline-title,
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday) .cm-header-1,
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday) h1 {
+  color: var(--daily-color);
+}
+
+/* Farbiger Balken links neben der Notiz */
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday).markdown-source-view .cm-sizer,
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday).markdown-preview-view .markdown-preview-sizer {
+  border-left: 4px solid var(--daily-color);
+  padding-left: 1em;
+}
+
+/* Unterstrich unter den Abschnittsüberschriften (ToDos, Ideen, …) */
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday) :is(h3, h4, .cm-header-3, .cm-header-4) {
+  text-decoration: underline;
+  text-decoration-color: var(--daily-color);
+  text-underline-offset: 4px;
+}

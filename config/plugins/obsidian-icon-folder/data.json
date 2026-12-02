@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiBackpack",
+      "LiArchive",
+      "LiAlarmClockCheck",
+      "LiAperture",
+      "LiArrowsUpFromLine"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "00 - Map": "LiAntenna",
+  "02 - Projekte": "LiAnvil",
+  "02 - Projekte/Auswahl": "LiArchiveRestore",
+  "02 - Projekte/Felunar": "LiALargeSmall",
+  "03 - Random": "LiActivity",
+  "05 - Texte": "LiBackpack",
+  "01 - Daily": "LiAlarmClock",
+  "02 - Projekte/RaceCarManager": "LiAlertTriangle",
+  "02 - Projekte/Pflanzen": "LiArrowsUpFromLine",
+  "98 - CLAUDE": "LiAtom",
+  "99 - Meta": "LiAperture",
+  "04 - Archiv": "LiArchive"
+}

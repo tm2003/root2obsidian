@@ -1,0 +1,7 @@
+# gerätespezifisch
+workspace*.json
+.trash/
+# Plugin-Programmdateien
+config/plugins/*/main.js
+config/plugins/*/manifest.json
+config/plugins/*/styles.css

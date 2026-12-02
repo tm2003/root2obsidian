@@ -14,7 +14,7 @@ CONFIG_FILES=(app appearance community-plugins core-plugins daily-notes graph zk
 GRAPH_FILTER='del(.scale, .close) | with_entries(select(.key | startswith("collapse-") | not))'
 
 # Muster für Tokens/Keys, die nie ins Repo dürfen
-SECRET_RE='(sk-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{30,}|xox[abprs]-[A-Za-z0-9-]{10,})'
+SECRET_RE='\b(sk-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{30,}|xox[abprs]-[A-Za-z0-9-]{10,})'
 
 die() { echo "Fehler: $*" >&2; exit 1; }
 command -v jq >/dev/null || die "jq nicht gefunden"

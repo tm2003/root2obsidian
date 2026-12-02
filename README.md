@@ -1,1 +1,1 @@
-# root2obsidian v1.0 | Custom Obsidian config:wqw
+# root2obsidian v1.0 | Custom Obsidian config

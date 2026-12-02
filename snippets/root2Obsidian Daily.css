@@ -3,16 +3,32 @@
  * Thorsten Mrotzek – MIT (siehe LICENSE)
  *
  * Das Daily-Template setzt per cssclasses die Klasse des Wochentags
- * (monday … sunday). Farben hier anpassen.
+ * (monday … sunday). Farben und Grautöne hier anpassen.
  */
 
-.monday    { --daily-color: #437cf3; }  /* blau      */
-.tuesday   { --daily-color: #51e1e9; }  /* cyan      */
-.wednesday { --daily-color: #52eea3; }  /* mint      */
-.thursday  { --daily-color: #ffd85e; }  /* gelb      */
-.friday    { --daily-color: #fa9f50; }  /* bernstein */
-.saturday  { --daily-color: #c952ed; }  /* lila      */
-.sunday    { --daily-color: #e3365e; }  /* rot       */
+/* Tagesfarbe (--daily-color) und grauer Kontrasthintergrund (--daily-bg) */
+.theme-dark .monday    { --daily-color: #437cf3; --daily-bg: #1a1a1a; }  /* blau      */
+.theme-dark .tuesday   { --daily-color: #51e1e9; --daily-bg: #1d1d1d; }  /* cyan      */
+.theme-dark .wednesday { --daily-color: #52eea3; --daily-bg: #202020; }  /* mint      */
+.theme-dark .thursday  { --daily-color: #ffd85e; --daily-bg: #232323; }  /* gelb      */
+.theme-dark .friday    { --daily-color: #fa9f50; --daily-bg: #262626; }  /* bernstein */
+.theme-dark .saturday  { --daily-color: #c952ed; --daily-bg: #2a2a2a; }  /* lila      */
+.theme-dark .sunday    { --daily-color: #e3365e; --daily-bg: #2e2e2e; }  /* rot       */
+
+/* Helles Theme: dunklere Farben, hellgraue Hintergründe */
+.theme-light .monday    { --daily-color: #2f5fc4; --daily-bg: #f4f4f4; }
+.theme-light .tuesday   { --daily-color: #1d9aa3; --daily-bg: #f0f0f0; }
+.theme-light .wednesday { --daily-color: #1e9e63; --daily-bg: #ececec; }
+.theme-light .thursday  { --daily-color: #b38a12; --daily-bg: #e8e8e8; }
+.theme-light .friday    { --daily-color: #c76a1f; --daily-bg: #e4e4e4; }
+.theme-light .saturday  { --daily-color: #9b2fc0; --daily-bg: #e0e0e0; }
+.theme-light .sunday    { --daily-color: #b8203f; --daily-bg: #dcdcdc; }
+
+/* Grauer Hintergrund für die ganze Notiz */
+:is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday):is(.markdown-source-view, .markdown-preview-view) {
+  --background-primary: var(--daily-bg);
+  background-color: var(--daily-bg);
+}
 
 /* Titel und H1 in der Tagesfarbe */
 :is(.monday, .tuesday, .wednesday, .thursday, .friday, .saturday, .sunday) .inline-title,

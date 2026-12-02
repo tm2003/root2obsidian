@@ -1,0 +1,16 @@
+{
+  "showRibbon": true,
+  "theme": "obsidian",
+  "cssTheme": "Vanilla AMOLED",
+  "accentColor": "#5480bb",
+  "interfaceFontFamily": "JetBrains Mono",
+  "textFontFamily": "JetBrains Mono",
+  "monospaceFontFamily": "JetBrains Mono",
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "Colored Sidebar Items",
+    "CyanVoxel's General Tweaks",
+    "Notebook Backgrounds",
+    "root2Obsidian General"
+  ]
+}
